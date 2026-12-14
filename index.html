@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studio Elegance | Nail Design & Manicure</title>
+    <meta name="description" content="Aplicativo oficial de agendamento do Studio Elegance. Escolha seu procedimento com leitura por voz e agende em poucos cliques." />
+    <meta property="og:title" content="Studio Elegance | Nail Design & Manicure" />
+    <meta property="og:description" content="Aplicativo oficial de agendamento do Studio Elegance." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#db2777" />
+    <link rel="apple-touch-icon" href="/src/assets/images/nail_alongamento_fibra_1797186637460.jpg" />
+  </head>
+  <body class="bg-pink-50/40 text-slate-900 font-sans antialiased min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(reg => console.log('ServiceWorker registered: ', reg.scope))
+            .catch(err => console.log('ServiceWorker registration failed: ', err));
+        });
+      }
+    </script>
+  </body>
+</html>

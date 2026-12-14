@@ -1,0 +1,21 @@
+{
+  "name": "Studio Elegance - Agendamento de Clientes",
+  "short_name": "StudioElegance",
+  "description": "Aplicativo de agendamento do Studio Elegance",
+  "start_url": "/?portal=client",
+  "display": "standalone",
+  "background_color": "#fdf2f8",
+  "theme_color": "#db2777",
+  "icons": [
+    {
+      "src": "/src/assets/images/nail_alongamento_fibra_1797186637460.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/src/assets/images/nail_alongamento_fibra_1797186637460.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "entities": {
+    "Service": {
+      "name": "string",
+      "description": "string",
+      "price": "number",
+      "durationMinutes": "number",
+      "imageUrl": "string"
+    },
+    "Appointment": {
+      "clientName": "string",
+      "clientPhone": "string",
+      "serviceIds": "array",
+      "serviceNames": "string",
+      "totalPrice": "number",
+      "totalDurationMinutes": "number",
+      "date": "string",
+      "time": "string",
+      "status": "string",
+      "cancelReason": "string",
+      "createdAt": "number",
+      "userId": "string"
+    },
+    "BlockedSlot": {
+      "date": "string",
+      "time": "string",
+      "reason": "string"
+    }
+  },
+  "firestore": {
+    "services": {
+      "schema": "Service",
+      "access": "public-read, auth-write"
+    },
+    "appointments": {
+      "schema": "Appointment",
+      "access": "auth-read-write"
+    },
+    "blockedSlots": {
+      "schema": "BlockedSlot",
+      "access": "public-read, auth-write"
+    }
+  }
+}
